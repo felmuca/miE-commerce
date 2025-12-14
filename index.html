@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uniformes Clínicos</title>
+
+  <!--
+    Enlazamos el CSS principal.
+  -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <!--
+    CONTENEDOR PRINCIPAL (Layout General)
+    Requerimiento 1: Crear un layout con CSS Grid y grid-template-areas.
+    Este <div class="layout"> será el "grid container" que posiciona:
+      - nav (menú superior)
+      - aside (barra lateral)
+      - main (grilla de productos)
+      - footer (pie de página)
+  -->
+  <div class="layout">
+
+    <!-- =========================
+         NAV / HEADER
+         ========================= -->
+    <header class="nav" aria-label="Barra superior">
+      <!--
+        Título del sitio. En el layout de referencia aparece centrado.
+      -->
+      <h1 class="nav__title">Uniformes Clínicos</h1>
+    </header>
+
+    <!-- =========================
+         ASIDE / BARRA LATERAL
+         ========================= -->
+    <aside class="sidebar" aria-label="Categorías">
+      <!--
+        Requerimiento 3: Utilizar Flexbox para distribución de elementos de la barra lateral.
+        En CSS, .sidebar__list se define como display:flex y flex-direction:column.
+      -->
+
+      <h2 class="sidebar__title">Categorías</h2>
+
+      <!--
+        Lista de categorías con contador.
+      -->
+      <ul class="sidebar__list">
+        <li class="sidebar__item">
+          <span class="sidebar__category">Poleras</span>
+          <span class="sidebar__count">(12)</span>
+        </li>
+        <li class="sidebar__item">
+          <span class="sidebar__category">Pantalones</span>
+          <span class="sidebar__count">(12)</span>
+        </li>
+        <li class="sidebar__item">
+          <span class="sidebar__category">Gorros / Turbantes</span>
+          <span class="sidebar__count">(4)</span>
+        </li>
+        <li class="sidebar__item">
+          <span class="sidebar__category">Abrigos</span>
+          <span class="sidebar__count">(2)</span>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- =========================
+         MAIN / GRILLA DE PRODUCTOS
+         ========================= -->
+    <main class="main" aria-label="Listado de productos">
+
+      <!--
+        Requerimiento 2: Crear una grilla de productos con CSS Grid.
+        Este contenedor .products-grid será display:grid en CSS.
+      -->
+      <section class="products-grid">
+
+        <!-- =========================================================
+             TARJETA DE PRODUCTO (REPETIBLE)
+             Requerimiento 4: Usar Flexbox para construir las tarjetas.
+             En CSS: .product-card { display:flex; flex-direction:column; }
+             ========================================================= -->
+
+        <!-- 01 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/POLERAS HOMBRE CHEROKEE INFINITY CK900A.jpg" alt="Polera Hombre Cherokee Infinity CK900A" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Polera Hombre Cherokee Infinity CK900A</h3>
+            <p class="product-card__price">$39.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 02 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/PANTALONES HOMBRE CHEROKEE INFINITY CK200A.jpg" alt="Pantalón Hombre Cherokee Infinity CK200A" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Pantalón Hombre Cherokee Infinity CK200A</h3>
+            <p class="product-card__price">$44.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 03 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/POLERA HOMBRE CHEROKEE REVOLUTION TECH WW755AB.jpg" alt="Polera Hombre Cherokee Revolution Tech WW755AB" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Polera Hombre Cherokee Revolution Tech WW755AB</h3>
+            <p class="product-card__price">$34.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 04 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/POLERA CHEROKEE REVOLUTION TECH MUJER WW775AB.jpg" alt="Polera Mujer Cherokee Revolution Tech WW775AB" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Polera Mujer Cherokee Revolution Tech WW775AB</h3>
+            <p class="product-card__price">$34.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 05 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/PANTALON MUJER CHEROKEE CORE STRETCH 24001.webp" alt="Pantalón Mujer Cherokee Core Stretch 24001" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Pantalón Mujer Cherokee Core Stretch 24001</h3>
+            <p class="product-card__price">$36.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 06 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/POLERA HOMBRE CHEROKEE CORE STRETCH 4725.jpg" alt="Polera Hombre Cherokee Core Stretch 4725" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Polera Hombre Cherokee Core Stretch 4725</h3>
+            <p class="product-card__price">$29.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 07 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/POLERA MUJER CHEROKEE CORE STRETCH 24703.jpg" alt="Polera Mujer Cherokee Core Stretch 24703" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Polera Mujer Cherokee Core Stretch 24703</h3>
+            <p class="product-card__price">$29.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 08 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/PANTALON CHEROKEE CORE STRETCH HOMBRE 4243.jpg" alt="Pantalón Hombre Cherokee Core Stretch 4243" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Pantalón Hombre Cherokee Core Stretch 4243</h3>
+            <p class="product-card__price">$36.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 09 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/GORRO CLINICO ANTIFLUIDO.jpg" alt="Gorro Clínico Antifluido" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Gorro Clínico Antifluido</h3>
+            <p class="product-card__price">$6.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 10 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/GORRO CLINICO LYCRA.jpg" alt="Gorro Clínico Lycra" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Gorro Clínico Lycra</h3>
+            <p class="product-card__price">$7.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 11 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/JOGGER MUJER CHEROKEE INFINITY CK110A.jpg" alt="Jogger Mujer Cherokee Infinity CK110A" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Jogger Mujer Cherokee Infinity CK110A</h3>
+            <p class="product-card__price">$46.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 12 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/PANTALONES MUJER CHEROKEE INFINITY.jpg" alt="Pantalón Mujer Cherokee Infinity" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Pantalón Mujer Cherokee Infinity</h3>
+            <p class="product-card__price">$44.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 13 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/POLERAS MUJER CHEROKEE INFINITY.jpg" alt="Polera Mujer Cherokee Infinity" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Polera Mujer Cherokee Infinity</h3>
+            <p class="product-card__price">$39.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 14 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/POLERA MUJER CHEROKEE LUXE.jpg" alt="Polera Mujer Cherokee Luxe" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Polera Mujer Cherokee Luxe</h3>
+            <p class="product-card__price">$37.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 15 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/PANTALONES MUJER CHEROKEE.jpg" alt="Pantalón Mujer Cherokee" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Pantalón Mujer Cherokee</h3>
+            <p class="product-card__price">$34.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 16 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/POLERA MUJER DICKIES EDS SIGNATURE.jpg" alt="Polera Mujer Dickies EDS Signature" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Polera Mujer Dickies EDS Signature</h3>
+            <p class="product-card__price">$31.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 17 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/PANTALONES MUJER DICKIES EDS SIGNATURE.jpg" alt="Pantalón Mujer Dickies EDS Signature" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Pantalón Mujer Dickies EDS Signature</h3>
+            <p class="product-card__price">$35.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 18 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/PANTALONES MUJER DICKIES EDS ESSENTIALS.jpg" alt="Pantalón Mujer Dickies EDS Essentials" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Pantalón Mujer Dickies EDS Essentials</h3>
+            <p class="product-card__price">$33.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 19 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/PANTALONES MUJER CHEROKEE WW MATERNITY.jpg" alt="Pantalón Mujer Cherokee WW Maternity" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Pantalón Mujer Cherokee WW Maternity</h3>
+            <p class="product-card__price">$39.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 20 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/PANTALONES MUJER CHEROKEE STATEMENT.jpg" alt="Pantalón Mujer Cherokee Statement" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Pantalón Mujer Cherokee Statement</h3>
+            <p class="product-card__price">$41.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 21 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/POLERA HOMBRE DICKIES EDS SIGNATURE.jpg" alt="Polera Hombre Dickies EDS Signature" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Polera Hombre Dickies EDS Signature</h3>
+            <p class="product-card__price">$31.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 22 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/PANTALONES HOMBRE DICKIES EDS SIGNATURE.jpg" alt="Pantalón Hombre Dickies EDS Signature" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Pantalón Hombre Dickies EDS Signature</h3>
+            <p class="product-card__price">$35.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 23 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/PANTALON MUJER CHEROKEE REVOLUTION TECH WW235AB.jpg" alt="Pantalón Mujer Cherokee Revolution Tech WW235AB" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Pantalón Mujer Cherokee Revolution Tech WW235AB</h3>
+            <p class="product-card__price">$38.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 24 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/POLERA MUJER CHEROKEE REVOLUTION WW610.jpg" alt="Polera Mujer Cherokee Revolution WW610" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Polera Mujer Cherokee Revolution WW610</h3>
+            <p class="product-card__price">$33.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 25 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/PANTALON MUJER CHEROKEE REVOLUTION WW120.jpg" alt="Pantalón Mujer Cherokee Revolution WW120" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Pantalón Mujer Cherokee Revolution WW120</h3>
+            <p class="product-card__price">$36.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 26 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/Poleras Mujer Tooniforms Prints.png" alt="Polera Estampada Mujer Tooniforms Prints" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Polera Estampada Mujer Tooniforms Prints</h3>
+            <p class="product-card__price">$32.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 27 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/Turbantes clinicos.jpeg" alt="Turbantes Clínicos (varios colores)" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Turbantes Clínicos</h3>
+            <p class="product-card__price">$8.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 28 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/GORRO CLÍNICO UNISEX CHEROKEE.jpeg" alt="Gorro Clínico Unisex Cherokee" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Gorro Clínico Unisex Cherokee</h3>
+            <p class="product-card__price">$9.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 29 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/POLAR MUJER MICROPOLAR.jpg" alt="Polar Mujer Micropolar" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Polar Mujer Micropolar</h3>
+            <p class="product-card__price">$24.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+        <!-- 30 -->
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/CHAQUETA HOMBRE CHEROKEE WW REVOLUTION.jpg" alt="Chaqueta Hombre Cherokee WW Revolution" />
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Chaqueta Hombre Cherokee WW Revolution</h3>
+            <p class="product-card__price">$49.990</p>
+          </div>
+          <button class="product-card__btn" type="button">Comprar</button>
+        </article>
+
+      </section>
+    </main>
+
+    <!-- =========================
+         FOOTER / PIE DE PÁGINA
+         ========================= -->
+    <footer class="footer" aria-label="Pie de página">
+      <p class="footer__text">© 2025 Mi E-commerce. Todos los derechos reservados.</p>
+    </footer>
+
+  </div>
+</body>
+</html>
